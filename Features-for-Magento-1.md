@@ -1,4 +1,4 @@
-# List of features (or info) available for Magento 1
+# List of features available for Magento 1
 
 ## Global Page Information
 
