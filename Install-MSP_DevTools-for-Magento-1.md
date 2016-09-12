@@ -18,4 +18,4 @@ composer require msp/devtools-m1
 - Flush your cache
 - Open Magento backend and go to `System > Configuration > MageSpecialist > DevTools`
 - Enable devtools and set IP restrictions
-- Optionally download PhpStorm Remote Call Plugin if you wish to integrate PhpStorm
+- Optionally download PhpStorm **Remote Call Plugin** if you wish to integrate PhpStorm
