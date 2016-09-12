@@ -8,7 +8,7 @@ This extension allows you to quickly access the information you need to debug yo
 ## Menu
 
 - Install Chrome Extension
-- [Install MSP_DevTools for Magento 1](msp-devtools-m1-install)
+- [Install MSP_DevTools for Magento 1](Install MSP_DevTools for Magento 1)
     - Features for Magento 1
 - Install MSP_DevTools for Magento 2
     - Features for Magento 2
