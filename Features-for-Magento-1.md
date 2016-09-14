@@ -20,3 +20,6 @@
 - **Blocks Tab**
     - Fully detailed info of single block: class, template file, cache, module ecc..
     - (phpstorm remote debugger link to template file)
+
+- **Profiler Tab**
+    - profiling with timing of single operation
